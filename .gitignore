@@ -1,0 +1,13 @@
+# Java compiled files
+*.class
+
+# NetBeans files
+/nbproject/private/
+/build/
+/dist/
+/nbbuild/
+/nbdist/
+
+# IDE files
+.idea/
+*.iml
